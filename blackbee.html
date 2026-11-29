@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101415">
+  <meta name="description" content="Reactive payment processing, webhook reconciliation across financial providers, and no-code integrations for accounts payable teams.">
+  <meta property="og:title" content="Blackbee AI | Bhupesh Gnanasekar">
+  <meta property="og:description" content="Reactive payment processing, webhook reconciliation across financial providers, and no-code integrations for accounts payable teams.">
+  <meta property="og:type" content="website">
+  <title>Blackbee AI | Bhupesh Gnanasekar</title>
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body class="case-study">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="Bhupesh Gnanasekar, home">
+        <span class="brand-icon" aria-hidden="true">&gt;_</span>
+        <span>bhupesh<span class="brand-suffix">.dev</span></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="projects.html" data-terminal-route="projects">Projects</a><a href="index.html#experience" data-terminal-route="experience">Experience</a><a href="index.html#contact" data-terminal-route="contact">Contact</a><a href="resume.html" data-terminal-route="resume">Résumé</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <article class="wrap case-layout">
+      <header class="case-header">
+        <a class="text-link back-link" href="projects.html">All projects</a>
+        <p class="eyebrow">Professional work</p>
+        <h1>Blackbee AI<span>.</span></h1>
+        <p class="case-subtitle">Intake-to-payment platform</p>
+        <ul class="tags" aria-label="Technologies"><li>Spring Boot Reactive</li><li>MongoDB</li><li>Webhooks</li><li>n8n</li></ul>
+      </header>
+      <div class="case-body">
+        <section class="case-section"><h2>The problem</h2><p>An intake-to-payment platform needs to track payments across providers that report outcomes through their own asynchronous callbacks.</p></section>
+        <section class="case-section"><h2>What I owned</h2><p>I owned backend delivery across a six-person team. My work included reactive Spring Boot and MongoDB pipelines, webhook handling across four providers, and integration nodes for n8n and Power Automate.</p></section>
+        <section class="case-section">
+          <h2>From provider webhook to reconciliation</h2>
+          <ol class="flow"><li><h3>Receive a provider event</h3><p>Plaid, Orum, Checkbook, or Bank of America sends an update through its integration.</p></li><li><h3>Process concurrent events</h3><p>The reactive backend handles concurrent payment events with non-blocking processing and MongoDB-backed persistence.</p></li><li><h3>Reconcile the payment</h3><p>The webhook handling flow reconciles the provider update with the platform’s payment state.</p></li></ol>
+        </section>
+        <section class="decision"><p class="eyebrow">Engineering decision</p><h2>Give AP teams a no-code integration path</h2><p>I published n8n and Power Automate nodes so accounts payable teams could connect workflows without writing custom integrations.</p></section>
+        <div class="case-links"><a class="button" href="https://www.blackbeeai.com/">Blackbee AI product site</a></div>
+      </div>
+    </article></main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner"><span>Bhupesh Gnanasekar</span><span>Chennai, India</span></div>
+  </footer>
+  
+</body>
+</html>

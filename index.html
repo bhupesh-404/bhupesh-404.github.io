@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101415">
+  <meta name="description" content="I build fintech backend systems for payments, accounts payable automation, and secure APIs.">
+  <meta property="og:title" content="Bhupesh Gnanasekar | Technical Lead">
+  <meta property="og:description" content="I build fintech backend systems for payments, accounts payable automation, and secure APIs.">
+  <meta property="og:type" content="website">
+  <title>Bhupesh Gnanasekar | Technical Lead</title>
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body class="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="Bhupesh Gnanasekar, home">
+        <span class="brand-icon" aria-hidden="true">&gt;_</span>
+        <span>bhupesh<span class="brand-suffix">.dev</span></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="projects.html" data-terminal-route="projects">Projects</a><a href="index.html#experience" data-terminal-route="experience">Experience</a><a href="index.html#contact" data-terminal-route="contact">Contact</a><a href="resume.html" data-terminal-route="resume">Résumé</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow hero-kicker">Backend Engineering <span aria-hidden="true">/</span> Fintech</p>
+          <h1>Bhupesh<br>Gnanasekar<span>.</span></h1>
+          <p class="hero-role">Technical Lead at <strong>Fintechy</strong></p>
+          <p class="hero-description">I build fintech backend systems for payments, accounts payable automation, and secure APIs.</p>
+          <p class="hero-experience">3.5 years of professional experience + 1 year as an intern at Cratoflow</p>
+          <div class="actions">
+            <a class="button primary" href="#projects">View projects</a>
+            <a class="button" href="#experience">Experience</a>
+            <a class="text-link" href="bhupesh-gnanasekar-resume.pdf" download>Download résumé</a>
+          </div>
+        </div>
+        <section class="terminal" data-terminal aria-labelledby="terminal-title">
+    <div class="terminal-bar">
+      <div class="terminal-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+      <h2 id="terminal-title">bhupesh@portfolio:~</h2>
+    </div>
+    <div class="terminal-body">
+      <div class="terminal-screen" data-screen>
+        <div class="terminal-output" data-output role="log" aria-label="Command output">
+          <p class="terminal-echo">$ whoami</p>
+          <p>Technical Lead at Fintechy</p>
+          <p class="terminal-echo">$ ls projects</p>
+          <p>paycore · blackbee · taxby · ap-engine</p>
+        </div>
+      </div>
+      <form class="terminal-form" hidden>
+        <label for="command"><span class="sr-only">Terminal command</span><span aria-hidden="true">~ $</span></label>
+        <input id="command" name="command" placeholder="Type help" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="120">
+        <button type="submit">Run</button>
+      </form>
+      <div class="command-list" data-command-list hidden>
+        <button type="button" data-command="help">help</button>
+        <button type="button" data-command="ls projects">ls projects</button>
+        <button type="button" data-command="open paycore">open paycore</button>
+      </div>
+    </div>
+  </section>
+      </div>
+    </section>
+    <section class="section wrap projects-section" id="projects" tabindex="-1" aria-labelledby="projects-title">
+      <div class="section-head"><span class="section-line" aria-hidden="true"></span><h2 id="projects-title">Projects</h2></div>
+      <div class="project-grid"><article class="project-card">
+    <div class="card-top"><span class="project-mark" aria-hidden="true">↔</span><span class="eyebrow">Personal project</span></div>
+    <h3><a href="paycore.html" data-terminal-route="paycore">PayCore</a></h3>
+    <p class="project-subtitle">Payment orchestration &amp; ledger</p>
+    <p class="card-summary">A Java microservices backend for coordinating payments and recording their financial effects in a double-entry ledger.</p>
+    <ul class="tags" aria-label="Technologies"><li>Java</li><li>Spring Boot</li><li>PostgreSQL</li><li>Kafka</li></ul>
+    <div class="card-links">
+      <a class="text-link" href="paycore.html" aria-label="Read the PayCore case study">Case study</a>
+      <a class="subtle-link" href="https://github.com/bhupesh-404/paycore">Source code</a>
+    </div>
+  </article><article class="project-card">
+    <div class="card-top"><span class="project-mark" aria-hidden="true">≋</span><span class="eyebrow">Professional work</span></div>
+    <h3><a href="blackbee.html" data-terminal-route="blackbee">Blackbee AI</a></h3>
+    <p class="project-subtitle">Intake-to-payment platform</p>
+    <p class="card-summary">Reactive payment processing, webhook reconciliation across financial providers, and no-code integrations for accounts payable teams.</p>
+    <ul class="tags" aria-label="Technologies"><li>Spring Boot Reactive</li><li>MongoDB</li><li>Webhooks</li><li>n8n</li></ul>
+    <div class="card-links">
+      <a class="text-link" href="blackbee.html" aria-label="Read the Blackbee AI case study">Case study</a>
+      
+    </div>
+  </article><article class="project-card">
+    <div class="card-top"><span class="project-mark" aria-hidden="true">{ }</span><span class="eyebrow">Project</span></div>
+    <h3><a href="taxby.html" data-terminal-route="taxby">Taxby</a></h3>
+    <p class="project-subtitle">API security &amp; payload encryption</p>
+    <p class="card-summary">End-to-end API payload encryption with JWE and ECDH-ES, transport security with TLS 1.3, and token proof of possession with DPoP.</p>
+    <ul class="tags" aria-label="Technologies"><li>TLS 1.3</li><li>DPoP</li><li>JWE</li><li>ECDH-ES</li></ul>
+    <div class="card-links">
+      <a class="text-link" href="taxby.html" aria-label="Read the Taxby case study">Case study</a>
+      
+    </div>
+  </article><article class="project-card">
+    <div class="card-top"><span class="project-mark" aria-hidden="true">▤</span><span class="eyebrow">Professional work</span></div>
+    <h3><a href="ap-engine.html" data-terminal-route="ap-engine">Accounts Payable Automation Engine</a></h3>
+    <p class="project-subtitle">Invoice processing &amp; payment integrations</p>
+    <p class="card-summary">An automated invoice-to-payment workflow that served as the platform’s primary revenue module.</p>
+    <ul class="tags" aria-label="Technologies"><li>MongoDB</li><li>SQL</li><li>Idempotency</li><li>Azure DevOps</li></ul>
+    <div class="card-links">
+      <a class="text-link" href="ap-engine.html" aria-label="Read the Accounts Payable Automation Engine case study">Case study</a>
+      
+    </div>
+  </article></div>
+    </section>
+    <section class="section wrap" id="experience" tabindex="-1" aria-labelledby="experience-title">
+    <div class="section-head"><span class="section-line" aria-hidden="true"></span><h2 id="experience-title">Experience</h2></div>
+    <div class="experience-grid">
+      <div class="timeline">
+        <section class="employer">
+          <h3>Fintechy</h3>
+          <ol><li class="role">
+            <div class="role-head"><h4>Technical Lead</h4><p>2026–Present</p></div>
+            
+            
+          </li><li class="role">
+            <div class="role-head"><h4>Senior Product Engineer</h4><p>2025–2026</p></div>
+            <ul class="highlights"><li>Owned end-to-end backend delivery across a six-person team.</li><li>Built reactive Spring Boot and MongoDB pipelines to process concurrent payment events without blocking.</li><li>Built webhook handling and reconciliation across Plaid, Orum, Checkbook, and Bank of America.</li><li>Published n8n and Power Automate integrations for accounts payable teams.</li></ul>
+            <a class="text-link" href="blackbee.html">Read the Blackbee AI case study</a>
+          </li><li class="role">
+            <div class="role-head"><h4>Product Engineer</h4><p>2023–2025</p></div>
+            <ul class="highlights"><li>Built an automated accounts payable engine that served as the platform’s primary revenue module.</li><li>Integrated four financial providers and implemented idempotent retries for payment requests.</li><li>Optimized frequent invoice lookups with targeted MongoDB and SQL indexes.</li><li>Automated deployments across environments using Azure DevOps.</li></ul>
+            <a class="text-link" href="ap-engine.html">Read the AP Engine case study</a>
+          </li></ol>
+        </section><section class="employer">
+          <h3>Cratoflow</h3>
+          <ol><li class="role">
+            <div class="role-head"><h4>Product Engineer Intern</h4><p>2022–2023 · 1 year</p></div>
+            <ul class="highlights"><li>Refactored legacy UI state management and reduced the client-side bundle size.</li></ul>
+            
+          </li></ol>
+        </section>
+      </div>
+      <aside class="skills-panel" aria-labelledby="skills-title">
+        <h3 id="skills-title">Technical skills</h3>
+        <div><h4>Backend</h4><p>Java · Spring Boot Reactive · REST APIs · Node.js</p></div><div><h4>Data</h4><p>SQL · MongoDB · PostgreSQL</p></div><div><h4>Delivery & integrations</h4><p>Azure DevOps · Git · n8n · Power Automate</p></div><div><h4>Frontend & tooling</h4><p>TypeScript · JavaScript · Socket.IO · Tailwind CSS</p></div>
+      </aside>
+    </div>
+  </section>
+    <section class="wrap section" id="contact" tabindex="-1" aria-labelledby="contact-title">
+      <div class="contact-panel">
+        <div><h2 id="contact-title">Get in touch</h2><p>Connect with me on LinkedIn or explore my code on GitHub.</p></div>
+        <div class="actions"><a class="button primary" href="https://www.linkedin.com/in/bhupeshgnanasekar/">LinkedIn</a><a class="button" href="https://github.com/bhupesh-404">GitHub</a></div>
+      </div>
+    </section></main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner"><span>Bhupesh Gnanasekar</span><span>Chennai, India</span></div>
+  </footer>
+  <script src="terminal.js" defer></script>
+</body>
+</html>

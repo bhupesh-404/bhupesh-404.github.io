@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101415">
+  <meta name="description" content="A Java microservices backend for coordinating payments and recording their financial effects in a double-entry ledger.">
+  <meta property="og:title" content="PayCore | Bhupesh Gnanasekar">
+  <meta property="og:description" content="A Java microservices backend for coordinating payments and recording their financial effects in a double-entry ledger.">
+  <meta property="og:type" content="website">
+  <title>PayCore | Bhupesh Gnanasekar</title>
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body class="case-study">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="Bhupesh Gnanasekar, home">
+        <span class="brand-icon" aria-hidden="true">&gt;_</span>
+        <span>bhupesh<span class="brand-suffix">.dev</span></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="projects.html" data-terminal-route="projects">Projects</a><a href="index.html#experience" data-terminal-route="experience">Experience</a><a href="index.html#contact" data-terminal-route="contact">Contact</a><a href="resume.html" data-terminal-route="resume">Résumé</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <article class="wrap case-layout">
+      <header class="case-header">
+        <a class="text-link back-link" href="projects.html">All projects</a>
+        <p class="eyebrow">Personal project</p>
+        <h1>PayCore<span>.</span></h1>
+        <p class="case-subtitle">Payment orchestration &amp; ledger</p>
+        <ul class="tags" aria-label="Technologies"><li>Java</li><li>Spring Boot</li><li>PostgreSQL</li><li>Kafka</li></ul>
+      </header>
+      <div class="case-body">
+        <section class="case-section"><h2>The problem</h2><p>A payment request can time out after the server accepts it, and a capture event can be delivered again. Each retry needs to resolve to the same logical payment and journal entry.</p></section>
+        <section class="case-section"><h2>What I owned</h2><p>I built a Java and Spring Boot backend with separate payment and ledger services. PostgreSQL stores payment state and accounting records, and Kafka carries capture events between services.</p></section>
+        <section class="case-section">
+          <h2>From payment request to ledger</h2>
+          <ol class="flow"><li><h3>Create payment</h3><p>The client sends an amount, currency, and Idempotency-Key. The payment service stores the request against the merchant and key.</p></li><li><h3>Process with a provider</h3><p>A worker claims the payment and submits it through a provider adapter. If the outcome is unknown, the service records an uncertain state for recovery.</p></li><li><h3>Publish the capture</h3><p>When the payment transitions to captured, an outbox record carries the capture event to Kafka.</p></li><li><h3>Post balanced entries</h3><p>The ledger consumes the capture event and debits gateway receivable while crediting merchant payable. The payment ID identifies the posting for deduplication.</p></li></ol>
+        </section>
+        <section class="decision"><p class="eyebrow">Engineering decision</p><h2>Scope retry keys to the merchant</h2><p>If the same merchant retries with the same key, amount, and currency, the service returns the existing payment. Reusing that key with a different amount or currency returns a conflict. A concurrent insert race resolves to the payment that won.</p></section>
+        <div class="case-links"><a class="button" href="https://github.com/bhupesh-404/paycore">GitHub repository</a><a class="button" href="https://github.com/bhupesh-404/paycore/blob/863e5c2c15f7ea42844b31b1b43bd4610fc05565/payment-service/src/main/java/com/paycore/payment/service/PaymentServiceImpl.java">Payment service</a><a class="button" href="https://github.com/bhupesh-404/paycore/blob/863e5c2c15f7ea42844b31b1b43bd4610fc05565/ledger-service/src/main/java/com/paycore/ledger/service/LedgerServiceImpl.java">Ledger service</a></div>
+      </div>
+    </article></main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner"><span>Bhupesh Gnanasekar</span><span>Chennai, India</span></div>
+  </footer>
+  
+</body>
+</html>
